@@ -1,0 +1,820 @@
+{
+  "metadata": {
+    "repository": "target",
+    "generated_at": "2026-08-31T01:24:19.187713",
+    "analyzer": "readme3",
+    "version": "2.0-evidence-first",
+    "file_count": 31
+  },
+  "policy": {
+    "purpose": "Repository evidence extraction for documentation generation.",
+    "important_rule": "Signals do not automatically represent confirmed product capabilities."
+  },
+  "files": [
+    {
+      "path": "visor13.html",
+      "name": "visor13.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 69730,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor3.html",
+      "name": "visor3.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 45088,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "base1.html",
+      "name": "base1.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 8559,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor7.html",
+      "name": "visor7.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 47549,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index6.html",
+      "name": "index6.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 69401,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor4.html",
+      "name": "visor4.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 87469,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index1.html",
+      "name": "index1.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 14688,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index.html",
+      "name": "index.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 79567,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor1.html",
+      "name": "visor1.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 50047,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index7.html",
+      "name": "index7.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 79553,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index4.html",
+      "name": "index4.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 29027,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor10.html",
+      "name": "visor10.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 49687,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": ".gitattributes",
+      "name": ".gitattributes",
+      "ext": "",
+      "language": "Other",
+      "size": 66,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "index3.html",
+      "name": "index3.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 89031,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor6.html",
+      "name": "visor6.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 49814,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index5.html",
+      "name": "index5.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 64796,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "ext": ".md",
+      "language": "Markdown",
+      "size": 17,
+      "text": true,
+      "important": true
+    },
+    {
+      "path": "visor12.html",
+      "name": "visor12.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 69656,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor2.html",
+      "name": "visor2.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 50560,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor5.html",
+      "name": "visor5.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 41996,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "proyecto1.html",
+      "name": "proyecto1.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 68298,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor8.html",
+      "name": "visor8.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 50266,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor9.html",
+      "name": "visor9.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 49311,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "index2.html",
+      "name": "index2.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 14969,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "visor11.html",
+      "name": "visor11.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 65316,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "data/camara_puntos.json",
+      "name": "camara_puntos.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 14321,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "data/camara_linea.json",
+      "name": "camara_linea.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 15211,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "data/camara_polygon.json",
+      "name": "camara_polygon.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 1728,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "data/PREDIOS.json",
+      "name": "PREDIOS.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 4132957,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "data/proyectos.geojson",
+      "name": "proyectos.geojson",
+      "ext": ".geojson",
+      "language": "Other",
+      "size": 25902,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": ".github/workflows/readme.yml",
+      "name": "readme.yml",
+      "ext": ".yml",
+      "language": "YAML",
+      "size": 223,
+      "text": true,
+      "important": false
+    }
+  ],
+  "structure": {
+    "visor13.html": 1,
+    "visor3.html": 1,
+    "base1.html": 1,
+    "visor7.html": 1,
+    "index6.html": 1,
+    "visor4.html": 1,
+    "index1.html": 1,
+    "index.html": 1,
+    "visor1.html": 1,
+    "index7.html": 1,
+    "index4.html": 1,
+    "visor10.html": 1,
+    ".gitattributes": 1,
+    "index3.html": 1,
+    "visor6.html": 1,
+    "index5.html": 1,
+    "README.md": 1,
+    "visor12.html": 1,
+    "visor2.html": 1,
+    "visor5.html": 1,
+    "proyecto1.html": 1,
+    "visor8.html": 1,
+    "visor9.html": 1,
+    "index2.html": 1,
+    "visor11.html": 1,
+    "data": 5,
+    ".github": 1
+  },
+  "important_files": [
+    "README.md",
+    ".github/workflows/readme.yml"
+  ],
+  "technologies": {
+    "Leaflet": {
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "visor13.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor3.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "base1.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor7.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index6.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor4.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index1.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor1.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index7.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index4.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor10.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index3.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor6.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "index5.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor12.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor2.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor5.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "proyecto1.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        },
+        {
+          "file": "visor8.html",
+          "line": 8,
+          "weight": 1,
+          "pattern": "\\bleaflet\\b"
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "npm": [],
+    "python": []
+  },
+  "environment_variables": [],
+  "api": [],
+  "database_tables": [],
+  "capability_signals": {
+    "Autenticación": {
+      "confidence": "medium",
+      "signals": [
+        {
+          "keyword": "auth",
+          "file": "index6.html",
+          "line": 874
+        },
+        {
+          "keyword": "auth",
+          "file": "index.html",
+          "line": 969
+        },
+        {
+          "keyword": "auth",
+          "file": "index7.html",
+          "line": 969
+        },
+        {
+          "keyword": "auth",
+          "file": "index5.html",
+          "line": 742
+        }
+      ]
+    },
+    "Mapas / cartografía": {
+      "confidence": "medium",
+      "signals": [
+        {
+          "keyword": "leaflet",
+          "file": "visor13.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "visor13.html",
+          "line": 323
+        },
+        {
+          "keyword": "leaflet",
+          "file": "visor3.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "visor3.html",
+          "line": 180
+        },
+        {
+          "keyword": "leaflet",
+          "file": "base1.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "base1.html",
+          "line": 87
+        },
+        {
+          "keyword": "leaflet",
+          "file": "visor7.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "visor7.html",
+          "line": 198
+        },
+        {
+          "keyword": "leaflet",
+          "file": "index6.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "index6.html",
+          "line": 8
+        },
+        {
+          "keyword": "leaflet",
+          "file": "visor4.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "visor4.html",
+          "line": 392
+        },
+        {
+          "keyword": "leaflet",
+          "file": "index1.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "index1.html",
+          "line": 8
+        },
+        {
+          "keyword": "leaflet",
+          "file": "index.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "index.html",
+          "line": 8
+        },
+        {
+          "keyword": "leaflet",
+          "file": "visor1.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "visor1.html",
+          "line": 180
+        },
+        {
+          "keyword": "leaflet",
+          "file": "index7.html",
+          "line": 8
+        },
+        {
+          "keyword": "mapa",
+          "file": "index7.html",
+          "line": 8
+        }
+      ]
+    },
+    "Exportación": {
+      "confidence": "low",
+      "signals": [
+        {
+          "keyword": "export",
+          "file": "index3.html",
+          "line": 1134
+        },
+        {
+          "keyword": "exportar",
+          "file": "index3.html",
+          "line": 1134
+        },
+        {
+          "keyword": "csv",
+          "file": "index3.html",
+          "line": 1938
+        }
+      ]
+    },
+    "Carga de archivos": {
+      "confidence": "medium",
+      "signals": [
+        {
+          "keyword": "document",
+          "file": "visor13.html",
+          "line": 1257
+        },
+        {
+          "keyword": "document",
+          "file": "visor3.html",
+          "line": 847
+        },
+        {
+          "keyword": "archivo",
+          "file": "base1.html",
+          "line": 87
+        },
+        {
+          "keyword": "document",
+          "file": "base1.html",
+          "line": 194
+        },
+        {
+          "keyword": "document",
+          "file": "visor7.html",
+          "line": 842
+        },
+        {
+          "keyword": "upload",
+          "file": "index6.html",
+          "line": 290
+        },
+        {
+          "keyword": "document",
+          "file": "index6.html",
+          "line": 1727
+        },
+        {
+          "keyword": "document",
+          "file": "visor4.html",
+          "line": 1863
+        },
+        {
+          "keyword": "document",
+          "file": "index1.html",
+          "line": 428
+        },
+        {
+          "keyword": "upload",
+          "file": "index.html",
+          "line": 273
+        },
+        {
+          "keyword": "document",
+          "file": "index.html",
+          "line": 1890
+        },
+        {
+          "keyword": "document",
+          "file": "visor1.html",
+          "line": 833
+        },
+        {
+          "keyword": "upload",
+          "file": "index7.html",
+          "line": 273
+        },
+        {
+          "keyword": "document",
+          "file": "index7.html",
+          "line": 1890
+        },
+        {
+          "keyword": "document",
+          "file": "index4.html",
+          "line": 790
+        },
+        {
+          "keyword": "document",
+          "file": "visor10.html",
+          "line": 845
+        },
+        {
+          "keyword": "file",
+          "file": "index3.html",
+          "line": 1938
+        },
+        {
+          "keyword": "document",
+          "file": "index3.html",
+          "line": 1604
+        },
+        {
+          "keyword": "file",
+          "file": "visor6.html",
+          "line": 848
+        },
+        {
+          "keyword": "document",
+          "file": "visor6.html",
+          "line": 899
+        }
+      ]
+    },
+    "Reportes / analítica": {
+      "confidence": "low",
+      "signals": [
+        {
+          "keyword": "report",
+          "file": "index3.html",
+          "line": 667
+        },
+        {
+          "keyword": "reporte",
+          "file": "index3.html",
+          "line": 667
+        }
+      ]
+    },
+    "Procesamiento de datos": {
+      "confidence": "medium",
+      "signals": [
+        {
+          "keyword": "etl",
+          "file": "visor13.html",
+          "line": 1777
+        },
+        {
+          "keyword": "etl",
+          "file": "visor3.html",
+          "line": 1187
+        },
+        {
+          "keyword": "etl",
+          "file": "visor7.html",
+          "line": 1207
+        },
+        {
+          "keyword": "etl",
+          "file": "visor4.html",
+          "line": 2187
+        },
+        {
+          "keyword": "etl",
+          "file": "visor1.html",
+          "line": 1365
+        },
+        {
+          "keyword": "etl",
+          "file": "visor10.html",
+          "line": 1232
+        },
+        {
+          "keyword": "etl",
+          "file": "index3.html",
+          "line": 1830
+        },
+        {
+          "keyword": "etl",
+          "file": "visor6.html",
+          "line": 1143
+        },
+        {
+          "keyword": "etl",
+          "file": "visor12.html",
+          "line": 1769
+        },
+        {
+          "keyword": "etl",
+          "file": "visor2.html",
+          "line": 1387
+        },
+        {
+          "keyword": "etl",
+          "file": "visor5.html",
+          "line": 1130
+        },
+        {
+          "keyword": "etl",
+          "file": "proyecto1.html",
+          "line": 1738
+        },
+        {
+          "keyword": "etl",
+          "file": "visor8.html",
+          "line": 1270
+        },
+        {
+          "keyword": "etl",
+          "file": "visor9.html",
+          "line": 1224
+        },
+        {
+          "keyword": "etl",
+          "file": "visor11.html",
+          "line": 1642
+        }
+      ]
+    }
+  },
+  "analysis": {},
+  "existing_readme": {
+    "exists": true,
+    "summary": [
+      "# ALGARROBO_WEB"
+    ]
+  }
+}
